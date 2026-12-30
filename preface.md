@@ -1,16 +1,15 @@
-# Preface 
-_Written for and by humans_ 
+# When you can't find what you're looking for, you have to build it yourself. 
+<small>Written for and by humans</small>
 
 ## Why this exists  
-**When you can't find what you're looking for, you have to build it yourself.** 
 
-We already knew that evaluations (aka evals) are important, but needed some help with the next step to set them up and see literally, what this looks like. Since this isn't something you do once, we also wanted to learn best practices to monitor performance and results after launch.  
+We know that evaluations (aka evals) are important, but needed help to understand how to set them up and see, literally, what an eval looks like. Because an eval isn't something you do once, we also wanted to learn best practices for monitoring performance and results after launch.  
 
-We want to acknowledge all of the great advice and tutorials out there. But when we couldn't readily find how-to advice that wasn't too technical or too high-level, we decided to write some advice ourselves. 
+Despite an abundance of tutorials, we couldn't readily find how-to advice that wasn't _too_ technical or _too_ high-level and decided to fill in this gap ourselves. 
 
-It's not about being afraid of technical. The issue here is more about access to tools and technology that you need to buy, secure, monitor, etc. If you're working on a personal project or at a small organization, this just isn't realistic or perhaps even necessary. 
+To be clear, it's not about being afraid of something technical. The friction we encountered was more about access to tools and technology that you need to buy, secure, monitor, etc. If you're working on a personal project or at a small organization, this just isn't realistic or perhaps even necessary. 
 
-We also came across a lot of advice that was so generic or a one-size-fits-all approach.  
+Advice that was overly generic and promoted a one-size-fits-all approach also didn't cover what we needed. 
 
 ## Some things we've tried 
 We added this because it illustrates some of what motivated us to try and make AI evaluations easier for everyday people. Note: this is neither exhaustive nor an endorsement for any particular company or brand. 
