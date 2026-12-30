@@ -4,10 +4,16 @@ Created by humans for humans who want to evaluate AI.
 # About Evals for Non-technical People 
 
 ## Who is this for
-Non-technical audience
+Not exhaustive, but a few people we had in mind writing this: 
+* People who have little to no experience with development a Non-technical audience
  * People who don't have a lot of resources
  * Personal projects
    
+# What are evals and why you need them, in brief 
+When you build something with generative AI, such as a skill or an agent, you need to know if it actually works. Because 
+
+There are thousands of articles, videos, and other resources that explain why 
+
 ## Purpose and scope 
 
 ### Out of scope
