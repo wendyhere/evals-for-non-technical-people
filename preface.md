@@ -12,27 +12,27 @@ To be clear, it's not about being afraid of something technical. The friction we
 Advice that was overly generic and promoted a one-size-fits-all approach also didn't cover what we needed. 
 
 ## Some things we've tried 
-We added this because it illustrates some of what motivated us to try and make AI evaluations easier for everyday people. Note: this is neither exhaustive nor an endorsement for any particular company or brand. 
+This is neither exhaustive nor an endorsement for any particular company or brand. This simply illustrates what motivated us.
 
-### It gets complicated and expensive very fast  
-* Braintrust (an evaluation software company) videos and advice are great, but we ran into issues with the tutorial when we had to pay for an API. The UI had also changed since the tutorial was created, so figuring out what that meant ate up time too. We decided to find a course where the exercises could be completed in the browser, no API or additional costs required.   
-* We also liked the Arize tutorial (another eval software company) on deeplearning.ai with Andrew Ng (a name to know in AI). Really well organized advice, but you need to know how to use Jupyter Notebooks to complete the exercises and get the full experience. We paused the tutorial when we realized it was taking us away from our goals and it was unnecessarily complicated (for now).
-* We were excited to challenge ourselves with a AI product design certification, which included a series of hands-on deep dives and technical courses. While we liked being exposed to different tools and services, we didn't expect that each course would introduce new accounts, things to download to your computer, and require new subscriptions to pay for, manage, and monitor, among other complexities. Worth it in many ways, but unsustainable, especially now with the new California tax on subscriptions. It's a disappointing disincentive and barrier for people who need to learn these skills, but can't afford it.    
+### Tutorials and classes 
+* Braintrust is an evaluation software company with terrific videos and advice. However, we ran into issues with the tutorial when we learned a few modules in that we needed to sign up and pay for an API. The UI also changed since the tutorial was created, so figuring out what that meant ate up time too. We learned that we should look for actively updated courses with browser-based exercises.  
+
+* The Arize tutorial (another eval software company) on deeplearning.ai with Andrew Ng is well organized advice, but you need to know how to use Jupyter Notebooks. You also have to pay to access all of the material and earn the certification. It was time well spent for learning about eval concepts, but the focus on technical application and using a specific tool took us away from our goal.
+  
+* We were excited to challenge ourselves with an AI product design certification. The series of courses were technical, hands-on deep dives. We liked learning about different tools and services, but each course required new accounts, more subscriptions to pay for, manage, and monitor, and things to download to your computer, among other complexities. It's unsustainable, especially with the new California tax on subscriptions. It's a disappointing disincentive and barrier for people who _need_ to learn these skills, but can't afford it.    
 
 ### Vocabulary. OMG. 
-* Sometimes you may not recognize something you actually already know. Just when we thought we had a handle on something, it felt like we were starting from scratch when we read documentation from different providers. But it's not you. A lot of things are called more than one thing or vice versa, different things share the same name. This isn't unique to AI, but it discourages understanding, comprehension, and confidence. So we stopped worrying so much about the vocabulary and focused more on understanding the concepts. It sounds so obvious when you say it out loud, but worth noting.     
+* Just when we thought we had a handle on something, it felt like we were starting from scratch when we read documentation from different providers. This is because a lot of things are called more than one thing or different things share the same name. This isn't unique to AI, but it challenges understanding, comprehension, and confidence. So we stopped worrying so much about the vocabulary and focused more on understanding the concepts.  
 
-### You have to be open minded to the value of exploring and experimenting  
-* It was hard not to feel like you just wasted hours of your limited time on earth going down a rabbit hole, getting stuck or otherwise not being able to move forward with something. We've both been hacking away at learning code and scope adjacent topics for years. On a positive note, we realized that everything we're doing now builds on what we've learned before, not just the facts, but how you need to think. You're going to walk away with learning something new no matter what you do. No time wasted.  
-
+### Keeping an open mind 
+* It's hard not to feel sometimes like we just wasted hours of life going down a rabbit hole or getting stuck and not being able to move forward. What we've realized is that everything we're doing now builds on what we've learned before. Not just the facts, but the mindset and how you need to think.
+  
 ## What's next 
-We're sharing part of our story because the world feels increasingly lonely, complicated, and disconnected. We don't believe that's the experience we're stuck with. 
+We're sharing part of our story because the world feels increasingly lonely, complicated, and disconnected. We don't believe that's the experience we're stuck with, and hope this kicks of new connections and conversations. 
 
-We believe there are others out there who share our interests, and we hope this kicks of new connections and conversations. 
+So there it is. That's why when we couldn't find what we wanted to about evals, we decided it was a good place to start. 
 
-When we couldn't find what we wanted about evals, we decided it was a good place to start. 
-
-Good luck! 
+Thanks,
 wendyhere & babyquail 
 
 
