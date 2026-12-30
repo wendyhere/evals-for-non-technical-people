@@ -4,17 +4,19 @@ Created by humans for humans who want to evaluate AI.
 # About Evals for Non-technical People 
 
 ## Who is this for
-Not exhaustive, but a few people we had in mind writing this: 
-* People who have little to no experience with development a Non-technical audience
- * People who don't have a lot of resources
- * Personal projects
+The audience we had in mind includes people who: 
+* Have little to no experience with coding 
+* Don't need or want to buy an enterprise or business tool  
+* Are working on personal projects
+* Built a skill or agent at work, but they're not an engineer   
    
 # What are evals and why you need them, in brief 
-When you build something with generative AI, such as a skill or an agent, you need to know if it actually works. Because 
+Our goal isn't to convince you that evaluating what you built with AI is important. Thousands of resources already do this. 
 
-There are thousands of articles, videos, and other resources that explain why 
+Without getting into the weeds, AI doesn't always deliver predictable outcomes. That's why when you build something with AI, such as a skill or an agent, evals help you learn whether it's actually working as intended. If you learn it's not, evals also help you figure out what to do next.   
 
-## Purpose and scope 
+## Purpose and scope
+The first version of our playbook focuses on the decisions and steps to build manual, human-led evaluations. We're focusing on this first so you don't have to buy anything else right now. For future additions, see our playbook roadmap. 
 
 ### Out of scope
 
