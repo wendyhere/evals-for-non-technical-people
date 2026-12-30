@@ -30,9 +30,10 @@ This is neither exhaustive nor an endorsement for any particular company or bran
 ## What's next 
 We're sharing part of our story because the world feels increasingly lonely, complicated, and disconnected. We don't believe that's the experience we're stuck with, and hope this kicks off new connections and conversations. 
 
-So there it is. That's why when we couldn't find what we wanted to about evals, we decided it was a good place to start. 
+So there it is. When we couldn't find what we wanted to about evals, we decided it was a good place to start. 
 
-Thanks,
+Thanks, 
+
 wendyhere & babyquail 
 
 
