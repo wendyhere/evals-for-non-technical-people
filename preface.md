@@ -19,7 +19,7 @@ This is neither exhaustive nor an endorsement for any particular company or bran
 
 * The Arize tutorial (another eval software company) on deeplearning.ai with Andrew Ng is well organized advice, but you need to know how to use Jupyter Notebooks. You also have to pay to access all of the material and earn the certification. It was time well spent for learning about eval concepts, but the focus on technical application and using a specific tool took us away from our goal.
   
-* We were excited to challenge ourselves with an AI product design certification. The series of courses were technical, hands-on deep dives. We liked learning about different tools and services, but each course required new accounts, more subscriptions to pay for, manage, and monitor, and things to download to your computer, among other complexities. It's unsustainable, especially with the new California tax on subscriptions. It's a disappointing disincentive and barrier for people who _need_ to learn these skills, but can't afford it.    
+* We were excited to challenge ourselves with an AI product design certification. The series of courses were technical, hands-on deep dives. We liked learning about different tools and services, but each course required new accounts, more subscriptions to pay for, manage, and monitor, and things to download to your computer, among other complexities. It's unsustainable, especially if you're in a state that taxes these subscriptions, like California. It's yet another disappointing disincentive and barrier for people who _need_ to learn these skills.    
 
 ### Vocabulary. OMG. 
 * Just when we thought we had a handle on something, it felt like we were starting from scratch when we read documentation from different providers. This is because a lot of things are called more than one thing or different things share the same name. This isn't unique to AI, but it challenges understanding, comprehension, and confidence. So we stopped worrying so much about the vocabulary and focused more on understanding the concepts.  
@@ -28,7 +28,7 @@ This is neither exhaustive nor an endorsement for any particular company or bran
 * It's hard not to feel sometimes like we just wasted hours of life going down a rabbit hole or getting stuck and not being able to move forward. What we've realized is that everything we're doing now builds on what we've learned before. Not just the facts, but the mindset and how you need to think.
   
 ## What's next 
-We're sharing part of our story because the world feels increasingly lonely, complicated, and disconnected. We don't believe that's the experience we're stuck with, and hope this kicks of new connections and conversations. 
+We're sharing part of our story because the world feels increasingly lonely, complicated, and disconnected. We don't believe that's the experience we're stuck with, and hope this kicks off new connections and conversations. 
 
 So there it is. That's why when we couldn't find what we wanted to about evals, we decided it was a good place to start. 
 
