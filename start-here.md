@@ -1,7 +1,7 @@
-Braindump of ideas
+# Concepts to add/consider in no particular order (yet) 
+
 * When to start thinking about evals 
-# Concepts to add/consider
-**In no particular order yet** 
+
 ## Random notes 
 * Evals used throughout instead of evaluations (definition on terminology page), testing, etc. 
 
