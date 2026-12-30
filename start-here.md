@@ -10,13 +10,24 @@ First day, before you build. Why:
 * Scope – types of questions, tasks, etc.
   * Use cases   
 * Out of scope
- * Knowledge boundaries, safety, guardrail responses 
+ * Knowledge boundaries, safety, guardrail responses
+ * Guardrail boundary 
  * Unintended risks    
 * Influences product design
 * Eval metrics - how well it responds to what's in scope
 * Model selection – AI costs money!
+* Informs the PRD
+ * Prioritize tasks / outcomes 
 
-### Data (or Data and Metrics?)  
+## Metrics (or Data and Metrics?)  
 * Accuracy, safety
 * Explain that each scenario has different metrics
+
+## Data 
+* Explain different types of data (deterministic, etc.) and relationships to evals 
+
+## Prepare 
+Based on data type 
+* Create question + answer pairs
+* SMEs
 * 
